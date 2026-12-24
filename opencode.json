@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "roblox-studio": {
+      "type": "local",
+      "command": [
+        "/home/zddeis/.local/share/roblox-studio-mcp/run-mcp.sh"
+      ],
+      "environment": {
+        "WINEPREFIX": "/home/zddeis/.local/share/roblox-studio-mcp/prefix"
+      },
+      "enabled": true,
+      "timeout": 120000
+    }
+  }
+}
